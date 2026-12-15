@@ -1,0 +1,33 @@
+# Local heavy assets & reverse-engineering workspaces (not distributed in repo)
+/apk/
+/ida/
+/remote/
+/cg/
+/extracted/
+/work/
+/extra_res2/
+
+# Archives & binary packages
+*.apk
+*.ids
+*.i64
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+*.tar
+*.tar.gz
+*.zip
+
+# Python & Node environments / caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+node_modules/
+
+# Logs & OS metadata
+*.log
+.DS_Store
+Thumbs.db

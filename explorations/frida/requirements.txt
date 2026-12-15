@@ -1,0 +1,10 @@
+# 早期动态 Hook 探索的 Python 依赖（锁定版本）
+#
+# 说明：主线 `tools/*.py` 只使用 Python 标准库，无需安装任何第三方包。
+# 仅在运行 `explorations/frida/unlock_cg.js` 进行动态调试时需要下列依赖：
+#
+# - frida 17.31.1 在 macOS arm64 + Python 3.12 上调用 `get_usb_device()` /
+#   `enumerate_processes()` 会触发段错误（SIGSEGV，退出码 139），必须锁定 16.7.19。
+# - 设备端需推送同版本的 `frida-server-16.7.19-android-arm64` 至 `/data/local/tmp/`。
+frida==16.7.19
+frida-tools==13.7.0
